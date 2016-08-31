@@ -1,0 +1,80 @@
+This page provides a list of all supported classes and a description:
+
+.Table of classes
+[width="100%",options="header"]
+|=======
+|Name of the class |Example usage |Description |Notes
+|`container` |`<section class="container">` |Creates a new container for elements |see `section`
+|`section` |`<section class="section"` |Creates a new container of the type section, without padding in the top and with extra margin for display multiples blocks in a column, and for display the header better |Use this semantically, if you could not display multiples sections in the same column or the section have not a header, a `container` should be used instead
+|`box` |`<div class="box">` |A simple container without padding |This have margin
+|`group` |`<div class="group">` |A simple container row-aligned for display groups of the same element but with different content |For buttons, see `button-group`
+|`button-group` |`<div class="button-group">` |A simple container for display groups of buttons |None
+|`list` |`<ul class="list">` |Styles a list (`<ol>` or `<ul>`) |See the `no-style` class
+|`no-style` |`<ul class="list no-list">` |Removes the list style decorations |None
+|`grid` |`<div class="grid">` |A simple container without padding for display multiples rows |If you do not need multiples rows, try using a single `row` instead
+|`row` |`<div class="row">` |A flexible container for display elements in a row |None
+|`col` |`<div class="col">` |A simple container for displays the columns of a row |None
+|`card` |`<aside class="card border">` |Displays shadow in the box |None
+|`form` |`<form class="form border">` |A container for display forms |None
+|`navigation` |`<nav class="navigation">` |A row-layout container for display groups of links |See `top-navigation` and `side-navigation`
+|`top-navigation` |`<nav class="top-navigation">` |Like `navigation`, but animates the links-bottom-border |None
+|`side-navigation` |`<aside class="side-navigation">` |Like `navigation`, but layout it's items in a column-model |None
+|`flexible` |`<div class="flexible">` |Layout it's children using the flexible-block-model |See `fcontainer`
+|`fcontainer` |`<section class="fcontainer">` |Like `flexible`, but designed for look like a `container` |None
+|`border` |`<span class="border">` |Adds border in all sides to the element. The default color is `#CCC` and is 1 pixel width |None
+|`border-vertical` |`<span class="border-vertical">` |Adds border in the top and bottom sides |None
+|`border-horizontal` |`<span class="border-horizontal">` |Adds border in the left and right sides |None
+|`center` |`<div class="flexible center">` |Center the flexible items |The container should be a flexible.
+|`text-center` |`<h1 class="text-center">` |Center the inner text elements |None
+|`left` |`<div class="flexible left">` |Align the flexible children to the left |None
+|`right` |`<div class="flexible right">` |Align the flexible children to the right |None
+|`centerme` |`<div class="flexible center"><span class="centerme">` |Forces to center this element |None
+|`button` |`<button class="button">` |Styles a button |None
+|`padding` |`<div class="padding">` |Adds 8 pixels of padding to the element |Is *obsolete*
+|`margin` |`<div class="margin">` |Adds 8 pixels of margin to the element |Is *obsolete*
+|`link` |`<div class="link">` |By default, the `navigation` classes only styles the `a` elements inside it's. If you need display in a `navigation` another element like an anchor, add the `link` class |None
+|`no-inner-border` |`<nav class="top-navigation no-inner-border">` |Disables the `top-navigation` inner border |None
+|`label` |`<label class="label">` |Styles a label of a form |None
+|`input` |`<input class="input">` |Styles the input based on it's type |See `select`, `textarea` and `inputtext`
+|`select` |`<select class="select">` |Styles the select input |See `input`, `textarea` and `inputtext`
+|`textarea` |`<textarea class="textarea">` |Styles the text area |See `input`, `select` and `inputtext`
+|`inputtext` |`<div class="inputtext">` |Styles the element like a `<input type="text">` |None
+|`fieldset` |`<fieldset class="fieldset">` |Styles a field set and it's legend |None
+|`dropdown` |`<div class="dropdown"><span class="dropdown-content">` |Creates a new dropdown |None
+|`dropdown-content` |`<div class="dropdown"><span class="dropdown-content">` |Declares the visible content when the dropdown is hovered |None
+|`inline-block` |`<div class="inline-block">` |Forces some elements to be displayed like an inline block |Only apply to dropdowns
+|`no-absolute` |`<div class="no-absolute">` |Forces the dropdown content to not be displayed with `position: absolute` |Only apply to dropdown content
+|`table` |`<table class="table">` |Creates a new table |None
+|`modal` |`<div class="modal">` |Creates a new modal container |See `modal-content`
+|`modal-content` |`<div class="modal"><div class="modal-content">` |Creates a new modal |Only works inside a `modal`
+|`close-button` |`<span class="close-button">` |Displays this element like a close-button |None
+|`no-margin` |`<div class="no-margin">` |Removes *all* margin of an element |None
+|`no-padding` |`<div class="no-padding">` |Removes *all* padding of an element |None
+|`no-border` |`<div class="no-border">` |Removes *all* borders of an element |None
+|`padding-`*n* |`<div class="padding-8">` |Adds *n* pixels of padding to an element |*n* can be 1, 2, 4, 8, 16, 32 or 64
+|`margin-`*n* |`<div class="margin-64">` |Adds *n* pixels of margin to an element |*n* can be 1, 2, 4, 8, 16, 32 or 64
+|`border-round` |`<div class="border-round">` |Sets the border radius to low |None
+|`border-ultra-round` |`<div class="border-ultra-round">` |Sets the border radius to medium |None
+|`border-jumbo-round` |`<div class="border-jumbo-round">` |Sets the border radius to high |None
+|`no-border-`*side* |`<div class="border no-border-top">` |Removes the border from a side |*side* can be `top`, `left`, `bottom` or `right`
+|`border-`*side* |`<div class="border-left">` |Adds border to a side |*side* can be `top`, `left`, `bottom` or `right`
+|`bs-`*n* |`<div class="border bs-8">` |Sets the border width to *n* pixels |*n* can be 1, 2, 4, 8, 16, 32 or 64
+|`total-width` |`<div class="total-width total-height">` |Sets the item's width to *all viewport width* |See `total-height`
+|`total-height` |`<div class="total-width total-height">` |Sets the item's height to *all viewport height* |See `total-width`
+|`width-block` |`<div class="width-block">` |Sets the item's width to all parent width minus the padding |See `height-block`
+|`height-block` |`<div class="height-block">` |Sets the item's height to all parent height minus the padding |See `width-block`
+|`overflow-`*mode* |`<div class="overflow-scroll">` |Sets the overflow mode to *mode* |Mode can be `hide`, `auto` or `scroll`
+|`f`*n* |`<div class="col f2 o4">` |Sets the flex item size to *n* relative to the other children |*n* can be 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 or 12
+|`o`*n* |`<div class="col f5 o3">` |Sets the flex item order to *n* |*n* can be 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 or 12
+|`self-`*align* |`<div class="col f3 o10 self-center">` |Sets the flex align mode for this item to *align* |*align* can be `start`, `center`, `end` or `stretch`
+|`align-`*align* |`<div class="row align-stretch">` |Sets the flex align mode for it's children to *align* |*align* can be `start`, `center`, `end` or `stretch`
+|`direction-`*dir* |`<div class="row direction-row-reverse">` |Sets the flex direction to *dir* |*dir* can be `row`, `column`, `row-reverse` or `column-reverse`
+|`justify-`*mode* |`<div class="row dorection-column justify-space-around">` |Sets the flex justify content mode to *mode* |*mode* can be `start`, `end`, `center`, `space-between` or `space-around`
+|`wrap` |`<div class="row wrap">` |Enables the flex wrap |None
+|`no-wrap` |`<div class="row no-wrap">` |Disables the flex wrap |None
+|`wrap-reverse` |`<div class="row wrap-reverse">` |Enables the flex wrap, and wraps in reverse mode |None
+|`wrap-`*mode* |`<div class="row wrap wrap-center">` |Sets the mode for align the content when it's wrapped |*mode* can be `start`, `end`, `center`, `space-between`, `space-around` or `stretch`
+|`content-`*mode* |`<div class="row wrap content-center">` |Sets the mode for align the content |*mode* can be `start`, `end`, `center`, `space-between`, `space-around` or `stretch`
+|`text-`*size* |`<h1 class="text-jumbo-5">` |Sets the text size to *size* |*size* can be `tiny`, `small`, `normal`, `big`, `ultra-big`, `large`, `xlarge`, `jumbo`, `jumbo-1`, `jumbo-2`, `jumbo-3`, `jumbo-4` or `jumbo-5`
+|`font-`*font* |`<span class="font-bold">` |Sets the font style or font family |*font* can be `normal`, `monospace`, `bold`, `italic` or `serif`. The modes `bold` and `italic` can be mixed with `monospace`, `normal` and `serif`
+|=======
