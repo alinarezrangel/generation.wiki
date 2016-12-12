@@ -10,7 +10,7 @@ This page provides a list of all supported classes and a description:
 |`group` |`<div class="group">` |A simple container row-aligned for display groups of the same element but with different content |For buttons, see `button-group`
 |`button-group` |`<div class="button-group">` |A simple container for display groups of buttons |None
 |`list` |`<ul class="list">` |Styles a list (`<ol>` or `<ul>`) |See the `no-style` class
-|`no-style` |`<ul class="list no-list">` |Removes the list style decorations |None
+|`no-style` |`<ul class="list no-style">` |Removes the list style decorations |None
 |`grid` |`<div class="grid">` |A simple container without padding for display multiples rows |If you do not need multiples rows, try using a single `row` instead
 |`row` |`<div class="row">` |A flexible container for display elements in a row |None
 |`col` |`<div class="col">` |A simple container for displays the columns of a row |None
